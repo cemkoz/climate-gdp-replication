@@ -1,0 +1,66 @@
+# Data licence and upstream terms
+
+The derived files in `data/` are released under **Creative Commons Attribution 4.0
+International (CC BY 4.0)**: <https://creativecommons.org/licenses/by/4.0/>, **except the two
+IPUMS-derived files listed under "IPUMS USA" below, which are not ours to license** and are
+provided under IPUMS's own terms.
+
+    Berk, Jonathan B., Jules H. van Binsbergen and Cem Kozanoglu (2026).
+    Derived data for "Climate variation in the United States reveals small effects of
+    permanent warming on economic activity". CC BY 4.0.
+
+Nothing in `data/` is raw source data, and nothing in it is person-level. Every file is an
+aggregate — flow cells, county- or state-year means, state shares — produced by
+`stage0_raw/build_inputs.py` from the upstream sources listed below. Attribution to *those*
+sources is required in addition to the attribution above; the required form is given per
+source.
+
+## Upstream sources and their terms
+
+| Source | Terms | Redistribution here |
+|---|---|---|
+| Census LEHD J2JOD (state and metropolitan) | U.S. Government work, public domain. J2JOD is the *public-use* origin–destination product; the underlying LEHD microdata are not used and no restricted-access agreement is involved. | Aggregated flow cells |
+| NOAA NCEI nClimDiv, monthly county | U.S. Government work, public domain | Population-weighted aggregates |
+| NOAA NCEI nClimGrid-Daily, county area averages | U.S. Government work, public domain | Population-weighted aggregates, degree days, threshold-day counts |
+| NCI SEER county population | Public use, no registration | Used as weights; a county × year population column ships in `county_panel` |
+| BEA SAGDP1 state GDP | U.S. Government work, public domain | Ships close to verbatim (`state_gdp`) |
+| Census urbanisation, land area, CBSA delineation files | U.S. Government work, public domain | Small state-level lookups |
+| NBER TAXSIM 35 | Free for research use; cite Feenberg and Coutts (1993) | Only take-home earnings computed from a TAXSIM schedule ship, as columns of the flow panels; no TAXSIM call is made at run time |
+| **IPUMS USA (census and ACS samples)** | **IPUMS terms — see below** | Two state-level aggregate files, not under CC BY |
+
+### IPUMS USA
+
+Two files derive from an IPUMS USA extract of the 2000 census 1% sample and the 2001–2024
+ACS samples:
+
+| File | What it is |
+|---|---|
+| `state_education` | Bachelor's-or-higher share of the 25+ population by state, 2015–2019 pooled |
+| `state_education_annual` | The same share by state × year, 2000–2024 |
+
+These are state-level shares, not an extract: no person-level records, person weights or
+identifiers.
+
+IPUMS's terms state that users will not redistribute the data without permission, with one
+exception: for sample data, a user may publish a subset of the data to meet journal
+requirements for accessing data related to a particular publication. These two files are
+provided under that exception, solely so that the exhibits of this paper can be reproduced.
+They are **not** released under CC BY 4.0, and you may not redistribute them further. For any
+other use, obtain your own extract from <https://usa.ipums.org/usa/>, drawing the 2000 census
+1% sample and the 2001–2024 ACS samples with the variables `YEAR STATEFIP PERWT AGE EDUC`.
+The bachelor's share is the person-weighted share of those aged 25 and over with `EDUC` ≥ 10.
+
+Required citation:
+
+    Steven Ruggles, Sarah Flood, Matthew Sobek, et al. IPUMS USA: Version 15.0
+    [dataset]. Minneapolis, MN: IPUMS, 2024. https://doi.org/10.18128/D010.V15.0
+
+### TAXSIM
+
+    Feenberg, Daniel Richard, and Elisabeth Coutts (1993). "An Introduction to the
+    TAXSIM Model." Journal of Policy Analysis and Management 12(1), 189-194.
+
+## Warranty
+
+The data are provided as is, without warranty of any kind. The authors are not responsible
+for any errors in the upstream sources or for conclusions drawn from these files.

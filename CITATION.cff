@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: "Replication package for \"Climate variation in the United States reveals small effects of permanent warming on economic activity\""
+message: "If you use this code or data, please cite both the software and the paper."
+type: software
+license: MIT
+version: "2.0.0"
+date-released: "2026-11-24"
+abstract: >-
+  Code and derived data reproducing every figure and Extended Data table of "Climate
+  variation in the United States reveals small effects of permanent warming on economic
+  activity". Estimates the wage-temperature gradient on LEHD Job-to-Job
+  Origin-Destination flows, at both the state and the metropolitan level, using
+  destination-minus-origin population-weighted mean annual temperature in degrees
+  Celsius. Self-contained: no network access and no raw-data download are required.
+authors:
+  - family-names: Berk
+    given-names: Jonathan B.
+    affiliation: "Stanford University and NBER"
+  - family-names: van Binsbergen
+    given-names: Jules H.
+    affiliation: "University of Pennsylvania and NBER"
+  - family-names: Kozanoglu
+    given-names: Cem
+    affiliation: "Stanford University"
+keywords:
+  - climate economics
+  - temperature and productivity
+  - internal migration
+  - job-to-job flows
+  - LEHD
+references:
+  - type: article
+    title: "Climate variation in the United States reveals small effects of permanent warming on economic activity"
+    year: 2026
+    authors:
+      - family-names: Berk
+        given-names: Jonathan B.
+      - family-names: van Binsbergen
+        given-names: Jules H.
+      - family-names: Kozanoglu
+        given-names: Cem

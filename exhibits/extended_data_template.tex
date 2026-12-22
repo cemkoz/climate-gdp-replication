@@ -1,0 +1,245 @@
+% =====================================================================
+% Extended Data for "Internal migration reveals small effects of permanent
+% warming on earnings". Compile standalone (pdfLaTeX) or \input into main.tex
+% after the References. Needs booktabs, graphicx, caption, amsmath, geometry.
+% =====================================================================
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{array}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+
+\captionsetup{font=small,labelfont=bf,labelsep=period,justification=raggedright,singlelinecheck=false}
+\renewcommand{\tablename}{Extended Data Table}
+\renewcommand{\figurename}{Extended Data Fig.}
+\newcommand{\sym}[1]{\rlap{$^{#1}$}}
+\newcolumntype{d}{>{\centering\arraybackslash}p{1.75cm}}
+\setlength{\tabcolsep}{5pt}
+
+\begin{document}
+
+\section*{Extended Data}
+\noindent Standard errors are in parentheses. $^{*}$, $^{**}$ and $^{***}$ denote significance at the 10, 5 and 1 percent levels. Temperatures are in $^{\circ}$C throughout. Mover regressions are weighted by the number of stable (EES) job-to-job movers in each origin--destination--sector--year cell and, unless stated otherwise, standard errors are clustered by origin--destination pair.
+
+% ------------------------------------------------------------------ ED Table 1
+\begin{table}[!h]
+\caption{\textbf{U.S. state climate and GDP.} Ordinary least squares over the 48 contiguous states, 2015--2019 averages. The dependent variable is log real GDP per capita and the regressor of interest is population-weighted mean annual state temperature. Controls are added progressively across columns. HC1 standard errors.}
+\centering\small
+\begin{tabular}{lddd}
+\toprule
+ & (1) & (2) & (3) \\
+\midrule
+Mean temperature & $-$0.0136\sym{**} & $-$0.0097 & $-$0.0125\sym{**} \\
+ & (0.0053) & (0.0061) & (0.0052) \\
+ln(Population) &  & 0.0333 & $-$0.0074 \\
+ &  & (0.0317) & (0.0338) \\
+Population density &  & 0.0001 & $-$0.0000 \\
+ &  & (0.0001) & (0.0001) \\
+\% Bachelor's degree &  & 0.0181\sym{***} & 0.0099\sym{**} \\
+ &  & (0.0042) & (0.0049) \\
+\% Urban population &  &  & 0.0059\sym{***} \\
+ &  &  & (0.0017) \\
+Working-age share &  &  & 2.9332 \\
+ &  &  & (2.2007) \\
+Constant & 11.1023 & 9.9672 & 8.7471 \\
+ & (0.0732) & (0.4504) & (1.1855) \\
+\midrule
+$R^2$ & 0.109 & 0.512 & 0.621 \\
+$N$ & 48 & 48 & 48 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\clearpage
+
+% ------------------------------------------------------------------ ED Table 2
+\begin{table}[p]
+\caption{\textbf{Earnings changes after moves: state, metropolitan and after-tax estimates.} Worker-migrant-weighted regressions of the within-worker, same-industry earnings change on the destination-minus-origin temperature difference. Columns (1)--(3) are measured across states and (4)--(6) across metropolitan areas (CBSAs). Columns (1) and (4) are the baseline with year and common-sector fixed effects; (2) and (5) add origin--destination differences in economic and demographic controls; (3) and (6) add origin and destination fixed effects, which absorb all permanent location characteristics so that the temperature coefficient captures transitory weather variation. The ``net'' rows replace gross earnings with take-home pay computed with NBER TAXSIM: ``net of state tax'' deducts state income tax only; ``net of all tax'' also deducts federal income tax and the employee share of FICA. Observations, clusters and $R^2$ refer to the gross specification.}
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{l*{6}{>{\centering\arraybackslash}p{1.55cm}}}
+\toprule
+ & \multicolumn{3}{c}{States} & \multicolumn{3}{c}{Metropolitan areas} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+ & (1) & (2) & (3) & (4) & (5) & (6) \\
+\midrule
+Temp.\ difference, gross & $-$0.0018\sym{***} & $-$0.0021\sym{***} & $-$0.0045\sym{***} & $-$0.0014\sym{***} & $-$0.0012\sym{***} & $-$0.0043\sym{***} \\
+ & (0.0005) & (0.0005) & (0.0007) & (0.0002) & (0.0002) & (0.0005) \\
+Temp.\ difference, net of state tax & 0.0002 & $-$0.0004 &  & 0.0004\sym{**} & 0.0001 &  \\
+ & (0.0004) & (0.0004) &  & (0.0002) & (0.0002) &  \\
+Temp.\ difference, net of all tax & 0.0009\sym{**} & 0.0002 &  & 0.0010\sym{***} & 0.0006\sym{***} &  \\
+ & (0.0004) & (0.0004) &  & (0.0002) & (0.0002) &  \\
+Log population difference &  & 0.0119\sym{***} &  &  & 0.0133\sym{***} &  \\
+ &  & (0.0021) &  &  & (0.0011) &  \\
+Population density difference &  & 0.0000\sym{*} &  &  & $-$0.0000 &  \\
+ &  & (0.0000) &  &  & (0.0000) &  \\
+Bachelor's share difference &  & 0.0027\sym{***} &  &  & 0.0035\sym{***} &  \\
+ &  & (0.0004) &  &  & (0.0002) &  \\
+\midrule
+Mean premium, gross & 0.096 & 0.096 & 0.096 & 0.092 & 0.092 & 0.092 \\
+Mean premium, net of all tax & 0.089 & 0.089 &  & 0.084 & 0.084 &  \\
+Year and common-sector FE & Yes & Yes & Yes & Yes & Yes & Yes \\
+Economic/demographic controls & No & Yes & No & No & Yes & No \\
+Origin/destination FE & No & No & Yes & No & No & Yes \\
+Observations & 688,219 & 688,219 & 688,219 & 5,100,136 & 5,100,136 & 5,100,136 \\
+OD pair clusters & 2,550 & 2,550 & 2,550 & 138,229 & 138,229 & 138,229 \\
+$R^2$ & 0.044 & 0.059 & 0.103 & 0.012 & 0.017 & 0.033 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\clearpage
+
+% ------------------------------------------------------------------ ED Table 3
+\begin{table}[p]
+\caption{\textbf{Temperature gradient based on heat- and cold-exposure measures.} The baseline specification re-estimated with four alternative climate regressors, all built from daily NOAA nClimGrid county data (contiguous states only) and population-weighted identically. Cooling and heating degree days use a 65\,$^{\circ}$F base; hot days are days with maximum temperature above 30\,$^{\circ}$C. ``Per SD'' multiplies each coefficient by the within-sample standard deviation of its regressor and is the column to read across.}
+\centering\small
+\begin{tabular}{lcccc}
+\toprule
+Climate measure & $\hat\beta$ (raw) & SE & Per SD & $N$ \\
+\midrule
+\multicolumn{5}{l}{\emph{State}} \\
+Mean temperature ($^{\circ}$C) & $-$0.0017931\sym{***} & (0.0004785) & $-$0.0096 & 658,445 \\
+Cooling degree days & $-$0.0000114\sym{***} & (0.0000021) & $-$0.0138 & 658,445 \\
+Heating degree days & 0.0000030\sym{***} & (0.0000011) & 0.0072 & 658,445 \\
+Hot days ($T_{\max} > 30\,^{\circ}$C) & $-$0.0002276\sym{***} & (0.0000414) & $-$0.0135 & 658,445 \\
+\addlinespace
+\multicolumn{5}{l}{\emph{Metropolitan}} \\
+Mean temperature ($^{\circ}$C) & $-$0.0014274\sym{***} & (0.0002192) & $-$0.0058 & 4,890,217 \\
+Cooling degree days & $-$0.0000097\sym{***} & (0.0000009) & $-$0.0097 & 4,890,217 \\
+Heating degree days & 0.0000018\sym{***} & (0.0000005) & 0.0032 & 4,890,217 \\
+Hot days ($T_{\max} > 30\,^{\circ}$C) & $-$0.0002104\sym{***} & (0.0000174) & $-$0.0104 & 4,890,217 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\clearpage
+
+% ------------------------------------------------------------------ ED Table 4
+\begin{table}[p]
+\caption{\textbf{Gradient estimates on the trimmed sample.} State and metropolitan temperature coefficients (per $^{\circ}$C) from the baseline specification, re-estimated as the sample is restricted to progressively smaller absolute origin--destination temperature gaps. ``\% kept'' is the share of full-sample worker-migrants that survives the restriction.}
+\centering\small
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{State} & \multicolumn{3}{c}{Metro} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Cap & \% kept & $\hat\beta$ & SE & \% kept & $\hat\beta$ & SE \\
+\midrule
+$|\Delta T| \le 5$ & 67.8\% & $-$0.001695 & (0.001060) & 83.7\% & $-$0.000086 & (0.000484) \\
+$|\Delta T| \le 10$ & 90.5\% & $-$0.000418 & (0.000541) & 95.1\% & $-$0.000356 & (0.000232) \\
+$|\Delta T| \le 15$ & 99.3\% & $-$0.001604\sym{***} & (0.000490) & 99.6\% & $-$0.001255\sym{***} & (0.000226) \\
+$|\Delta T| \le 20$ & 100.0\% & $-$0.001792\sym{***} & (0.000462) & 100.0\% & $-$0.001332\sym{***} & (0.000211) \\
+No cap & 100.0\% & $-$0.001819\sym{***} & (0.000459) & 100.0\% & $-$0.001354\sym{***} & (0.000210) \\
+\bottomrule
+\end{tabular}
+\end{table}
+\clearpage
+
+% ------------------------------------------------------------------ ED Table 5
+\begin{table}[p]
+\caption{\textbf{Temperature gradient excluding Alaska and Hawaii.} Baseline temperature coefficients (per $^{\circ}$C) after removing the two non-contiguous states, which sit at the extremes of the climate distribution and carry the extractive-industry corridors discussed in the text. Rows drop Alaska and Hawaii as destination, as origin, and on either side; the first row is the unrestricted sample.}
+\centering\small
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{State} & \multicolumn{3}{c}{Metro} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Restriction & $\hat\beta$ & SE & $N$ & $\hat\beta$ & SE & $N$ \\
+\midrule
+Full sample & $-$0.00182\sym{***} & (0.00046) & 688,219 & $-$0.00135\sym{***} & (0.00021) & 5,100,136 \\
+Drop AK+HI as destination & $-$0.00178\sym{***} & (0.00047) & 672,779 & $-$0.00135\sym{***} & (0.00021) & 5,068,216 \\
+Drop AK+HI as origin & $-$0.00182\sym{***} & (0.00047) & 673,586 & $-$0.00138\sym{***} & (0.00021) & 5,069,789 \\
+Drop AK+HI on either side & $-$0.00179\sym{***} & (0.00048) & 658,445 & $-$0.00138\sym{***} & (0.00022) & 5,039,381 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\clearpage
+
+% ------------------------------------------------------------------ ED Table 6
+\begin{table}[p]
+\caption{\textbf{Alternative standard-error clusterings.} The temperature coefficients of Extended Data Table 2 under eight covariance estimators; the point estimate is identical across columns by construction. HC1 treats every cell as independent. ``OD pair'' is the baseline (2,550 state pairs; 138,229 metro pairs). ``Origin-year'' and ``Dest.-year'' cluster by geography-year cell. ``Origin'' and ``Destination'' cluster by geography alone, pooling all years (51 states; 386 CBSAs), and are the most conservative estimators reported, though with 51 clusters the state block is also the most exposed to few-cluster bias. ``Multiway'' combines OD pair, origin-year and destination-year clustering by the Cameron--Gelbach--Miller formula.}
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccccc}
+\toprule
+Specification & $\hat\beta$ & HC1 & OD pair & Origin-year & Dest.-year & Origin & Destination & Multiway & $N$ \\
+\midrule
+\multicolumn{10}{l}{\emph{State}} \\
+Baseline & $-$0.00182 & 0.00009 & 0.00046 & 0.00018 & 0.00027 & 0.00062 & 0.00111 & 0.00053 & 688,219 \\
++ econ/demog. controls & $-$0.00207 & 0.00011 & 0.00045 & 0.00023 & 0.00027 & 0.00081 & 0.00101 & 0.00054 & 688,219 \\
+\addlinespace
+\multicolumn{10}{l}{\emph{Metropolitan}} \\
+Baseline & $-$0.00135 & 0.00005 & 0.00021 & 0.00011 & 0.00013 & 0.00037 & 0.00044 & 0.00025 & 5,100,136 \\
++ econ/demog. controls & $-$0.00118 & 0.00006 & 0.00022 & 0.00014 & 0.00013 & 0.00048 & 0.00041 & 0.00027 & 5,100,136 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+\clearpage
+
+% ------------------------------------------------------------------ ED Table 7
+\begin{table}[p]
+\caption{\textbf{Warmth as an amenity.} Gravity and within-pair regressions of bilateral metropolitan migration flows on temperature, holding population fixed. The sample is all-mover metro-to-metro flows, 2000--2023, aggregated over destination sector. Column (1) is at the destination-metro $\times$ year level: the dependent variable is log total in-migration and ``Temperature'' is the destination's own mean temperature. Columns (2)--(4) are at the directed corridor $\times$ year level: the dependent variable is the log flow from origin to destination and ``Temperature'' is the destination-minus-origin difference. Column (2) adds an unordered metro-pair fixed effect common to both directions; column (3) adds both metros' populations; column (4) absorbs origin-metro rather than pair fixed effects. Regressions are unweighted, with standard errors clustered on the destination CBSA in column (1) and on the metro pair otherwise. At equal metro size the warmer member of a corridor receives $e^{0.043}-1 \approx 4$ percent more movers than the colder member (SE 0.001).}
+\centering\small
+\begin{tabular}{ldddd}
+\toprule
+ & (1) & (2) & (3) & (4) \\
+\midrule
+Temperature ($^{\circ}$C) & 0.0095\sym{***} & 0.0039\sym{***} & 0.0036\sym{***} & 0.0076\sym{***} \\
+ & (0.0035) & (0.0001) & (0.0001) & (0.0010) \\
+Log destination population & 0.9286\sym{***} &  & 0.6513\sym{***} & 0.5021\sym{***} \\
+ & (0.0163) &  & (0.0088) & (0.0043) \\
+Log origin population &  &  & 0.6420\sym{***} &  \\
+ &  &  & (0.0088) &  \\
+\midrule
+Year FE & Yes & Yes & Yes & Yes \\
+Metro-pair FE & No & Yes & Yes & No \\
+Origin-metro FE & No & No & No & Yes \\
+Clusters & 386 & 73,815 & 73,815 & 73,815 \\
+Observations & 9,032 & 1,906,281 & 1,906,281 & 1,906,281 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\clearpage
+
+% ------------------------------------------------------------------ ED Table 8
+\begin{table}[p]
+\caption{\textbf{Broadening the sample: sector switchers and short non-employment gaps.} Panel a reproduces the baseline and controls specifications on same-sector movers (first row) and then expands the sample to workers who change sector, with destination-sector fixed effects (second row) and without sector fixed effects (third row). Panel b bridges from the main sample to one that includes movers with a short non-employment gap between jobs (LEHD AQHire-S transitions pooled with EES); the data vintage with short-gap movers carries no origin sector, so the sample is broadened in two steps. State-level baseline specification.}
+\centering\small
+\begin{tabular}{lcccc}
+\toprule
+\multicolumn{5}{l}{\emph{a. Sector switchers}} \\
+ & \multicolumn{2}{c}{State} & \multicolumn{2}{c}{Metropolitan} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Sample and sector controls & (1) & (2) & (3) & (4) \\
+\midrule
+Same-sector + sector FE & $-$0.0018\sym{***} & $-$0.0021\sym{***} & $-$0.0014\sym{***} & $-$0.0012\sym{***} \\
+ & (0.0005) & (0.0005) & (0.0002) & (0.0002) \\
+All movers, destination-sector FE & $-$0.0019\sym{***} & $-$0.0020\sym{***} & $-$0.0012\sym{***} & $-$0.0008\sym{***} \\
+ & (0.0005) & (0.0005) & (0.0002) & (0.0003) \\
+All movers, no sector FE & $-$0.0019\sym{***} & $-$0.0021\sym{***} & $-$0.0013\sym{***} & $-$0.0008\sym{***} \\
+ & (0.0005) & (0.0005) & (0.0003) & (0.0003) \\
+\midrule
+\multicolumn{5}{l}{\emph{b. Short non-employment gaps (state)}} \\
+Sample & $\hat\beta$ & SE & \multicolumn{2}{c}{$N$ (cells)} \\
+\midrule
+Same-sector sample, stable jobs only & $-$0.00182\sym{***} & (0.00046) & \multicolumn{2}{c}{688,219} \\
+All-mover sample, stable jobs only & $-$0.00186\sym{***} & (0.00049) & \multicolumn{2}{c}{901,268} \\
+All-mover sample, adding short-gap moves & $-$0.00171\sym{***} & (0.00051) & \multicolumn{2}{c}{958,257} \\
+\bottomrule
+\end{tabular}
+\end{table}
+\clearpage
+
+% ------------------------------------------------------------------ ED Fig 1
+\begin{figure}[p]
+\centering
+\includegraphics[width=0.75\textwidth]{EDFig1.pdf}
+\caption{\textbf{Earnings changes after moves at the metropolitan level.} Binned scatter of the within-worker, same-industry earnings change for internal migrants against the destination-minus-origin difference in population-weighted mean annual temperature, measured across metropolitan areas (CBSAs) rather than states. Each point is a worker-migrant-weighted mean within a bin (point area proportional to the number of movers); the line is the column (4) regression slope of Extended Data Table 2 ($\beta \approx -0.0014$ per $^{\circ}$C), estimated on the unbinned data. The dashed line has slope $-0.02$ per $^{\circ}$C, the low end of existing estimates. As in the state data, the permanent-climate gradient is small relative to the roughly 9 percent average move premium.}
+\end{figure}
+\clearpage
+
+\end{document}
